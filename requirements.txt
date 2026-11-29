@@ -1,0 +1,5 @@
+ollama
+python-dotenv
+rich
+prompt-toolkit
+anthropic
